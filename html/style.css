@@ -1,0 +1,427 @@
+a {
+  color: #242424;
+  text-decoration: none;
+  font-size: 1em;
+  font-family: "manrope", sans-serif;
+}
+
+.moi img {
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.bebe {
+  width: 500px;
+  height: 450px;
+  object-fit: cover;
+}
+
+.entete a {
+  padding-left: 20px;
+}
+
+em {
+  color: #A5B4FC;
+  font-style: normal;
+}
+
+h1 {
+  font-size: 3em;
+  color: #A5B4FC;
+  font-family: "montserrat", sans-serif;
+  margin-bottom: 30px;
+}
+
+p {
+  font-size: 1.1em;
+  color: #F9F8FF;
+  font-family: "manrope", sans-serif;
+}
+
+li {
+  font-size: 1em;
+  color: #F9F8FF;
+  font-family: "manrope", sans-serif;
+}
+
+.entete,
+.pied-de-page {
+  background-color: white;
+}
+
+h2 {
+  color: #F9F8FF;
+}
+
+body {
+  background-color: #2d1f39;
+
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.cta {
+  /*pour avoir les bordures rond,couleur de texte blanc,un degrader,le lien au centre  
+    et une marge exterieur de 30px */
+  border-radius: 50px;
+  color: white;
+  background: linear-gradient(#8E86B5, #ACAEED);
+  text-align: center;
+  margin: 20px;
+  padding: 10px 15px 10px 15px;
+  display: inline-block;
+
+}
+
+.cta:hover {
+  /*pour que les len de type cta ne soit pas souligner*/
+  text-decoration: none;
+  background: linear-gradient(#696484, #696484);
+}
+
+.carre-contenue {
+  /*pour que le paragraphe et la liste non  ont une bordure droite et une bordure en bas*/
+  background-color: #2d1f39;
+  border-right: 1px solid #8e86b5;
+  border-bottom: 1px solid #8e86b5;
+  padding: 50px;
+}
+
+header,
+footer {
+  background-color: white;
+  padding: 20px 50px 20px 50px;
+}
+
+.transparent:hover {
+  opacity: 0.5;
+}
+
+.transparent {
+  margin-left: 30px;
+  width: 100px;
+  height: 50px;
+  object-fit: cover;
+  
+}
+
+.section {
+  /*pour que l'image de robbie lens soit a droite , le paragraphe et le lien soient a gauche */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 50%;
+  left: 50%;
+  padding-right: 0;
+}
+
+.lyra{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.a-propos-main {
+  /*pour que le paragraphe et la liste non ordonnee aient une largeur de 50% et etre au centre automatiquement*/
+  width: 50%;
+  margin: auto;
+}
+
+.carre-contenue h2,
+ul {
+  /*pour avoir la marge interieur entre le titre et la liste non ordonnée*/
+  margin-top: 30px;
+}
+
+nav,
+footer {
+  /*pour avoir le logo d'un cote et les lien de l'autre cote*/
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.espacée{
+  margin-right: 100px;
+}
+
+.image {
+  /*pour avoir le fond de l'image en blanc et une marge interieur entre le fond blanc et le fond violet*/
+ background-color: rgb(255, 225, 205);
+  padding: 50px;
+}
+
+.image h2 {
+  /*pour avoir le titre au centre*/
+  color: #242424;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.bon {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+ margin-bottom: 50px;
+  gap: 25px;
+}
+
+.image img {
+  /*pour centrer les images et mettre les espaces entre eux*/
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio-section-photos {
+  /*pour avoir le fond en blanc les titres de niveau h2 au centre et et une marge interieur
+    entre portfolio et le titre paysage */
+  background-color: rgb(255, 237, 237);
+  text-align: center;
+}
+
+.portfolio-section-photos h2 {
+  /*pour avoir les titre h2 en couleur et une marge exterieur en bas*/
+  color: #242424;
+  margin-bottom: 80px;
+}
+
+.grid-paysage {
+  /*pour disposer les elements comme ci c'etait dans un tableau,pour que les elements remplissent la page
+     en largeur automatiquement,pour avoir le nombre de ranger et la hauteur en pixel,et un espace entre eux*/
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 300px 300px;
+  gap: 25px;
+   object-fit: cover;
+   height: 100%;
+   width: 100%;
+}
+
+.grid-portrait {
+  /*pareil que les paysage mais avec deux ranger*/
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 300px 300px;
+  gap: 25px;
+   object-fit: cover;
+}
+
+.grid-paysage img,
+.grid-portrait img {
+  /*pour redimensionner les images afin qu'ils remplissent leur conteneur*/
+  width: 100%;
+  height: 100%;
+
+}
+
+.lien-photo {
+  position: relative;
+}
+
+.photo-hover {
+  /*pour afficher sur les image voir photo*/
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+
+}
+
+.lien-photo:hover .photo-hover {
+  display: flex;
+}
+
+th {
+  /*pour les bordures, une marge et le couleur du texte*/
+  border: 1px solid #8e86b5;
+  padding: 15px;
+  color: #F9F8FF;
+}
+
+td {
+  /*pour les bordures, une marge et le couleur du texte*/
+  border: 1px solid #8e86b5;
+  padding: 80px;
+  color: #F9F8FF;
+}
+
+table {
+  /*pour les bordures de tout le tableau,etre au centre et un marge en bas,longueur de 100%*/
+  border-collapse: collapse;
+  margin: auto;
+  margin-bottom: 50px;
+  width: 100%;
+  font-family: "manrope", sans-serif;
+}
+
+h2 {
+  /*pour le titre*/
+  text-align: center;
+  margin-bottom: 80px;
+  color: #F9F8FF;
+  font-family: "manrope", sans-serif;
+  font-size: 2em;
+}
+
+form {
+  /*pour rendre le tableau flexible,en colone,une longueur maximal de 100% et etre au centre*/
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  margin: auto;
+  color: #fff;
+}
+
+.form-email {
+  /*en ligne et de l'espace entre eux*/
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.form-email input {
+  /*pour la longueur du prenom et du nom*/
+  width: 470px;
+}
+
+section {
+  padding: 80px;
+}
+
+.form-column {
+  /*permet d'avoir le nom et prenom sur une meme ligne et marge entre la case et leur titre */
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  /*pour avoir la marge interieur les bouts rond et les bordures invisibles*/
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+label {
+  /*pour la marge en bas entre la nom et la case*/
+  margin-bottom: 10px;
+}
+
+input[type='submit'] {
+  /*pour la longueur du boutton,centrer le boutton et la marge*/
+  width: 200px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+.TITRE {
+  text-align: center;
+}
+
+@media screen and (max-width: 996px) {
+  .Tarifs {
+    display: none;
+  }
+
+  .a-propos-main,
+  .carre-contenue {
+    width: 95%;
+  }
+}
+
+@media screen and (max-width: 996px) {
+  .lyra {
+    /*pour avoir l'image de robbie lens en haut et les ecrits en bas*/
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lyra div {
+    order: 2;
+    padding-right: 0;
+  }
+
+ .lyra img {
+    order: 1;
+    margin-bottom: 20px;
+    width: 100%;
+    height: 150%;
+  }
+
+
+  .image div {
+    /*pour avoir les image en colone*/
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .form-email input {
+    /*pour avoir le formulaire en colone*/
+
+    flex-direction: column;
+    width: 97%;
+  }
+
+  .form-email {
+    /*suite et aligner*/
+    flex-direction: column;
+    width: 97%;
+  }
+}
+
+@media screen and (max-width: 996px) {
+  .grid-paysage {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .grid-portrait {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+@media screen and (max-width: 996px) {
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-right: 10px;
+  }
+
+  header nav img {
+    margin-bottom: 20px;
+  }
+
+  header,
+  footer {
+    padding: 20px 20px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+.espacement {
+  display: grid;
+  grid-template-rows: 1fr;
+}
